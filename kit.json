@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "fire-emblem-three-houses-switch-toolkit",
+  "name": "Fire Emblem: Three Houses Co-op Kit",
+  "system": "Nintendo Switch",
+  "edition": "USA v1.0",
+  "mode": "2-4 players command armies together",
+  "requirements": "Fire Emblem: Three Houses USA v1.0 ROM, Nintendo Switch emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/fire-emblem-three-houses-switch-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
